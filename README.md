@@ -12,3 +12,10 @@ die 001er-Reihe und die 201er-Reihe.
 | c1     | 120     |
 
 Privates Material, nicht zur Weitergabe.
+
+## Datendateien
+
+- `scenarios_final.json` - 300 Szenarien (a1_001 bis c1_060): Transkript (`lines`), Titel, Level, Umgebung, Sprecher und je sechs Fragen mit Optionen, richtiger Antwort (`correct_index`) und Erklaerung.
+- `Szenarien_300_Neue.json` - 300 Szenarien (a1_201 bis c1_260), gleicher Aufbau.
+
+Das Feld `audio_file` verweist auf die jeweilige mp3, Format `<level>/<scenario_id>.mp3`.
